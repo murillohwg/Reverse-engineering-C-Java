@@ -1,0 +1,10 @@
+public class Senha {
+    public static void main(String[] args) {
+        if (args.length > 0 && args[0].equals("javaR3verse")) {
+            System.out.println("Acesso concedido!");
+        } else {
+            System.out.println("Acesso negado.");
+        }
+    }
+}
+
