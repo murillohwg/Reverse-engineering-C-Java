@@ -36,7 +36,6 @@ A investigação seguiu uma abordagem metódica, do mais simples ao mais complex
 
 3.  **Análise Estática com Ghidra:** Para validar a descoberta e entender o fluxo do programa, o binário foi aberto no Ghidra. A descompilação da função `main` mostrou claramente a lógica de comparação e a string da senha.
 
-    > **[INSERIR SCREENSHOT AQUI]** - *Uma imagem do código descompilado no Ghidra mostrando a função `main` e a chamada `strcmp` com a senha "m0n0l1th".*
 
 ---
 
@@ -56,7 +55,6 @@ A natureza do bytecode Java torna o processo de reversão mais direto:
 
 2.  **Descompilação com JD-GUI:** Para uma visão ainda mais clara, o arquivo `.class` foi aberto no JD-GUI. A ferramenta reconstruiu o código-fonte original quase perfeitamente, revelando a senha em texto claro na estrutura `if`. A senha era **`javaR3verse`**.
 
-    > **[INSERIR SCREENSHOT AQUI]** - *Uma imagem do código descompilado no JD-GUI ou Bytecode Viewer mostrando a classe `Senha` com a condição `if` e a senha "javaR3verse".*
 
 ---
 
